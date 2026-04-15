@@ -44,7 +44,9 @@ conn.execute(
 #    """
 #)
 #conn.execute(
-#    ('Bruno','Diaz','1980-12-20')
+#    """
+#    INSERT INTO estudiantes(nombre, apellidos, fecha_nacimiento)
+#    VALUES ('Bruno','Diaz','1980-12-20')
 #    """
 #)
 
